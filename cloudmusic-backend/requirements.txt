@@ -1,0 +1,13 @@
+# Web API 框架（如果使用 FastAPI）
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic>=2.12.0
+
+# HTTP 请求
+requests>=2.31.0
+
+# Coze SDK
+cozepy>=0.20.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
